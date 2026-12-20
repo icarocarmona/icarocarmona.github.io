@@ -171,12 +171,6 @@
             .marquee-track { animation: none; }
         }
 
-        /* --- Float Animation (Hero Cards) --- */
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50%       { transform: translateY(-10px); }
-        }
-
         /* --- Section Dividers --- */
         .section-divider {
             line-height: 0;
@@ -243,7 +237,7 @@
     <main class="pt-20">
 
         <!-- ===== HERO SECTION ===== -->
-        <section id="hero-section" class="relative pt-20 pb-52">
+        <section id="hero-section" class="relative pt-20 pb-40">
             <!-- Gradient Mesh Background -->
             <div class="absolute inset-0 -z-10 overflow-hidden">
                 <div class="absolute inset-0" id="hero-mesh" style="background: radial-gradient(ellipse 80% 50% at 20% 40%, rgba(13,148,136,0.18) 0%, transparent 60%), radial-gradient(ellipse 60% 40% at 80% 20%, rgba(22,52,92,0.14) 0%, transparent 55%), radial-gradient(ellipse 70% 60% at 50% 90%, rgba(13,148,136,0.10) 0%, transparent 50%), #f8f9fb; transition: background 0.08s ease-out;"></div>
@@ -283,41 +277,6 @@
                     </a>
                 </div>
 
-                <!-- Floating Stats Cards (desktop only) -->
-                <div class="relative mt-16 h-32 hidden md:block" aria-hidden="true">
-                    <!-- Card: Projetos -->
-                    <div class="absolute left-4 lg:left-16 top-0 bg-white/85 backdrop-blur-md border border-white/70 shadow-xl rounded-2xl px-5 py-4 text-left w-44"
-                         style="animation: float 4s ease-in-out infinite;">
-                        <div class="flex items-center space-x-2 mb-1">
-                            <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
-                            <span class="text-[10px] font-semibold text-gray-500 uppercase tracking-wide">Projetos</span>
-                        </div>
-                        <p class="text-2xl font-extrabold text-gray-900">200+</p>
-                        <p class="text-xs text-gray-500">entregues com sucesso</p>
-                    </div>
-
-                    <!-- Card: ROI -->
-                    <div class="absolute inset-x-0 mx-auto top-4 bg-white/85 backdrop-blur-md border border-white/70 shadow-xl rounded-2xl px-5 py-4 text-left w-44"
-                         style="animation: float 6s ease-in-out 1.5s infinite;">
-                        <div class="flex items-center space-x-2 mb-1">
-                            <div class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></div>
-                            <span class="text-[10px] font-semibold text-gray-500 uppercase tracking-wide">ROI Médio</span>
-                        </div>
-                        <p class="text-2xl font-extrabold text-gray-900">10x</p>
-                        <p class="text-xs text-gray-500">retorno sobre investimento</p>
-                    </div>
-
-                    <!-- Card: Satisfação -->
-                    <div class="absolute right-4 lg:right-16 top-0 bg-white/85 backdrop-blur-md border border-white/70 shadow-xl rounded-2xl px-5 py-4 text-left w-44"
-                         style="animation: float 5s ease-in-out 0.8s infinite;">
-                        <div class="flex items-center space-x-2 mb-1">
-                            <div class="w-2 h-2 rounded-full bg-navy-600 animate-pulse"></div>
-                            <span class="text-[10px] font-semibold text-gray-500 uppercase tracking-wide">Satisfação</span>
-                        </div>
-                        <p class="text-2xl font-extrabold text-gray-900">98%</p>
-                        <p class="text-xs text-gray-500">dos clientes recomendam</p>
-                    </div>
-                </div>
             </div>
 
             <!-- Diagonal divider: hero → trust bar -->
@@ -361,50 +320,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- ===== STATS COUNTER SECTION ===== -->
-        <section class="py-20 bg-gradient-to-r from-navy-600 to-navy-800 relative overflow-hidden">
-            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(rgba(255,255,255,0.3) 1px, transparent 1px); background-size: 24px 24px;"></div>
-            <!-- Decorative orbs -->
-            <div class="absolute top-0 right-0 w-72 h-72 bg-teal-500 rounded-full mix-blend-screen filter blur-[80px] opacity-15"></div>
-            <div class="absolute bottom-0 left-0 w-72 h-72 bg-teal-400 rounded-full mix-blend-screen filter blur-[80px] opacity-15"></div>
-
-            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center text-white">
-                    <div class="reveal">
-                        <div class="text-5xl font-extrabold mb-2 tabular-nums">
-                            <span class="counter" data-target="50" data-suffix="+">0</span>
-                        </div>
-                        <p class="text-navy-200 font-medium text-sm uppercase tracking-wide">Projetos Entregues</p>
-                    </div>
-                    <div class="reveal delay-100">
-                        <div class="text-5xl font-extrabold mb-2 tabular-nums">
-                            <span class="counter" data-target="10" data-suffix="x">0</span>
-                        </div>
-                        <p class="text-navy-200 font-medium text-sm uppercase tracking-wide">ROI Médio</p>
-                    </div>
-                    <div class="reveal delay-200">
-                        <div class="text-5xl font-extrabold mb-2 flex items-center justify-center tabular-nums">
-                            <span class="counter" data-target="99" data-suffix="">0</span><span class="text-3xl">.9%</span>
-                        </div>
-                        <p class="text-navy-200 font-medium text-sm uppercase tracking-wide">Uptime Garantido</p>
-                    </div>
-                    <div class="reveal delay-300">
-                        <div class="text-5xl font-extrabold mb-2 tabular-nums">
-                            <span class="counter" data-target="30" data-suffix="+">0</span>
-                        </div>
-                        <p class="text-navy-200 font-medium text-sm uppercase tracking-wide">Clientes Ativos</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Diagonal divider: Stats (dark) → Services (white) -->
-        <div class="section-divider bg-gradient-to-r from-navy-600 to-navy-800 -mt-px">
-            <svg viewBox="0 0 1440 60" preserveAspectRatio="none" class="w-full h-12" fill="white" xmlns="http://www.w3.org/2000/svg">
-                <polygon points="0,60 1440,0 1440,60"/>
-            </svg>
-        </div>
 
         <!-- ===== SERVICES SECTION ===== -->
         <section id="servicos" class="py-24 bg-white relative z-10">
@@ -541,14 +456,6 @@
                                         <i data-lucide="cpu" class="w-10 h-10 text-teal-400 animate-pulse"></i>
                                     </div>
 
-                                    <div class="absolute top-4 right-4 bg-slate-800/90 p-3 rounded-lg border border-slate-600 shadow-lg animate-[bounce_3s_infinite] backdrop-blur-sm w-28">
-                                        <div class="text-[10px] text-slate-400 mb-1">Eficiência</div>
-                                        <div class="h-1.5 w-full bg-slate-700 rounded-full overflow-hidden">
-                                            <div class="h-full bg-green-500 w-[92%] rounded-full animate-[pulse_2s_infinite]"></div>
-                                        </div>
-                                        <div class="text-right text-xs text-green-400 font-mono mt-1">98.4%</div>
-                                    </div>
-
                                     <div class="absolute bottom-8 left-4 bg-slate-800/90 p-3 rounded-lg border border-slate-600 shadow-lg animate-[bounce_4s_infinite] backdrop-blur-sm w-36">
                                         <div class="text-[10px] text-slate-400 mb-1">Processamento Neural</div>
                                         <div class="flex items-end space-x-1 h-6 mt-1">
@@ -630,35 +537,6 @@
 
             // Clip-path image reveals reuse the same observer
             document.querySelectorAll('.reveal-clip').forEach(el => revealObserver.observe(el));
-
-            // =============================================
-            // STATS COUNTER
-            // =============================================
-            const counterObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const el = entry.target;
-                        const target = parseInt(el.dataset.target, 10);
-                        const suffix = el.dataset.suffix || '';
-                        const duration = 1800;
-                        const stepTime = 16;
-                        const steps = duration / stepTime;
-                        const increment = target / steps;
-                        let current = 0;
-                        const timer = setInterval(() => {
-                            current += increment;
-                            if (current >= target) {
-                                current = target;
-                                clearInterval(timer);
-                            }
-                            el.textContent = Math.floor(current) + suffix;
-                        }, stepTime);
-                        counterObserver.unobserve(el);
-                    }
-                });
-            }, { threshold: 0.5 });
-
-            document.querySelectorAll('.counter').forEach(counter => counterObserver.observe(counter));
 
             // =============================================
             // 3D CARD TILT
